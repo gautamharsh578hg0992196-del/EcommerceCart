@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>
+            E-Commerce Shop
+        </title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header>
+            <h1>ShopEase</h1>
+            <div class="cart-icon">
+                Cart ()
+            <span id="cart-count">0</span>
+            </div>
+        </header>
+       <section class="products">
+
+    <div class="product">
+        <img src="images/OIP.jpg">
+        <h3>Laptop</h3>
+        <p>₹50000</p>
+        <button onclick="addToCart(1,'Laptop',50000)">
+            Add to Cart
+        </button>
+    </div>
+
+    <div class="product">
+        <img src="images/phone.jpg">
+        <h3>Smartphone</h3>
+        <p>₹25000</p>
+        <button onclick="addToCart(2,'Smartphone',25000)">
+            Add to Cart
+        </button>
+    </div>
+
+    <div class="product">
+        <img src="images/headp.jpg">
+        <h3>Headphones</h3>
+        <p>₹3000</p>
+        <button onclick="addToCart(3,'Headphones',3000)">
+            Add to Cart
+        </button>
+    </div>
+
+</section>
+
+<section class="cart-section">
+    <h2>Your Cart</h2>
+
+    <div id="cart-items"></div>
+
+    <h3>Total: ₹<span id="total">0</span></h3>
+
+    <button class="checkout-btn" onclick="goToCheckout()">
+    Checkout
+</button>
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
